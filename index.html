@@ -7,7 +7,7 @@
    ЖИ: 1) UJ_API берілсе — сол сервер арқылы (кілтсіз);
        2) әйтпесе — Google Gemini тікелей, кілт осы браузерде ғана сақталады. */
 (function(){
-var UJ_API='';               /* Cloudflare Worker болса: 'https://....workers.dev/api/ai' */
+var UJ_API='https://uy-jobalaushy.amanqeldiev-nurdaulet.workers.dev/api/ai';               /* Cloudflare Worker болса: 'https://....workers.dev/api/ai' */
 var MODELS=['gemini-flash-latest','gemini-2.5-flash'];
 var KEY='uj_gemini_key';
 function getKey(){try{return localStorage.getItem(KEY)||''}catch(e){return ''}}
@@ -52,7 +52,15 @@ window.ujResetKey=function(){setKey('')};
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Үй жобалаушы</title>
+<title>AI Үй жобалаушы – ЖИ көмегімен жеке үй жоспары, 3D және смета</title>
+<meta name="description" content="AI Үй жобалаушы – жасанды интеллект көмегімен жеке үйдің жоспарын тегін құрастыратын қазақша сайт: қабат жоспары, 3D модель, ҚР құрылыс нормалары бойынша тексеру, үйдің құны теңгемен, PDF есеп. Проект дома с ИИ, планировка дома онлайн.">
+<meta name="keywords" content="үй жобасы, үй жоспары, жеке үй, жасанды интеллект, ЖИ, 3D үй, құрылыс сметасы, Қазақстан, проект дома, планировка дома онлайн, AI house planner">
+<link rel="canonical" href="https://amanqeldievnurdaulet-alt.github.io/uy-jobalaushy/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Үй жобалаушы – ЖИ көмегімен үй жоспары">
+<meta property="og:description" content="Талаптарыңызды енгізіңіз – ЖИ үй жоспарын сызады, 3D көрсетеді, нормаларға тексеріп, құнын теңгемен есептейді.">
+<meta property="og:url" content="https://amanqeldievnurdaulet-alt.github.io/uy-jobalaushy/">
+<meta name="robots" content="index,follow">
 <meta name="claude:search" content="Қазақша үй жобалау сайты: ЖИ жеке үйдің қабат жоспарын сызады, пайдаланушы оны өзгертеді, нормалар бойынша тексереді, шынайы 3D көріністе қарайды, құнын теңгемен есептеп, PDF есеп жүктейді. House floor plan designer, AI architect, 3D home planner, cost estimate.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
